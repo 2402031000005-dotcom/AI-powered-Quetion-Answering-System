@@ -1,0 +1,11 @@
+[server]
+# Raise Streamlit's per-file upload cap (default 200 MB). Keep DOCUMIND_MAX_FILE_MB in sync.
+maxUploadSize = 1024
+# Keep the default for browser<->server messages; the app only sends small summaries.
+maxMessageSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

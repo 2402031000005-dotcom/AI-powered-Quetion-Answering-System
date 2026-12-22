@@ -1,0 +1,6 @@
+# Optional features (install what you need)
+pytesseract             # OCR for scanned PDFs. Also install the Tesseract PROGRAM with language packs: eng, guj, hin
+pillow
+pypdfium2               # lets OCR re-read pages whose text layer is garbled (Gujarati/Hindi font-encoding problems)
+sentence-transformers   # cross-language retrieval (Gujarati question -> English passage)
+spacy                   # names / places detection; then: python -m spacy download en_core_web_sm
